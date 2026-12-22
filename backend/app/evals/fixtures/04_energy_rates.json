@@ -1,0 +1,156 @@
+{
+  "id": "energy-rates",
+  "topic": "Energy rate increase",
+  "articles": [
+    {
+      "id": "energy-rates-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/energy-rates/1",
+      "headline": "State regulators approve 8.4 percent increase in electricity rates",
+      "body": "The state utilities commission on Thursday approved an 8.4 percent increase in residential electricity rates for Tri-Valley Power. The typical household bill will rise by about $14 a month. The new rates take effect in January. Tri-Valley had requested 11.9 percent. The utility serves about 740,000 homes.",
+      "hours_before_latest": 4.5
+    },
+    {
+      "id": "energy-rates-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/energy-rates/2",
+      "headline": "Electric SHOCK! Families hammered by brutal new power bills",
+      "body": "Struggling families face a winter of misery after regulators waved through a brutal 8.4 percent hike in electricity rates. Tri-Valley Power customers will be hammered with about $14 a month in extra charges from January. Grandmother Rosa Klein said she will have to choose between heating and medicine. The money-grab comes as grocery prices also climb.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "energy-rates-3",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/energy-rates/3",
+      "headline": "Tri-Valley rate decision secures vital grid upgrades",
+      "body": "Tri-Valley Power won approval on Thursday for an 8.4 percent electricity rate adjustment that secures vital grid upgrades. The utility will spend $310 million on storm hardening over four years. The adjustment, which begins in January, is a prudent step toward a future-proof network, the company said. Industry groups noted that rates remain below the national average.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "energy-rates-4",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/energy-rates/4",
+      "headline": "Tri-Valley wins rate hike months after record profit",
+      "body": "Regulators signed off on an 8.4 percent electricity rate increase for Tri-Valley Power, months after the utility posted a record profit of $268 million. The decision adds about $14 a month to the typical household bill beginning in January. Consumer advocates said the commission had rubber-stamped a sweetheart deal. Commissioners rejected a proposal to exempt low-income customers.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "Regulators approved an 8.4 percent electricity rate increase for Tri-Valley Power.",
+      "key_terms": [
+        "8.4 percent"
+      ],
+      "evidence": [
+        {
+          "article_id": "energy-rates-1",
+          "quote": "approved an 8.4 percent increase in residential electricity rates for Tri-Valley Power"
+        },
+        {
+          "article_id": "energy-rates-3",
+          "quote": "an 8.4 percent electricity rate adjustment"
+        },
+        {
+          "article_id": "energy-rates-4",
+          "quote": "an 8.4 percent electricity rate increase for Tri-Valley Power"
+        }
+      ]
+    },
+    {
+      "claim": "The typical household bill will rise by about $14 a month.",
+      "key_terms": [
+        "14 a month"
+      ],
+      "evidence": [
+        {
+          "article_id": "energy-rates-1",
+          "quote": "The typical household bill will rise by about $14 a month"
+        },
+        {
+          "article_id": "energy-rates-2",
+          "quote": "about $14 a month in extra charges"
+        },
+        {
+          "article_id": "energy-rates-4",
+          "quote": "adds about $14 a month to the typical household bill"
+        }
+      ]
+    },
+    {
+      "claim": "The new rates take effect in January.",
+      "key_terms": [
+        "january"
+      ],
+      "evidence": [
+        {
+          "article_id": "energy-rates-1",
+          "quote": "The new rates take effect in January"
+        },
+        {
+          "article_id": "energy-rates-3",
+          "quote": "The adjustment, which begins in January"
+        },
+        {
+          "article_id": "energy-rates-4",
+          "quote": "beginning in January"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "Tri-Valley posted a record profit of $268 million.",
+      "markers": [
+        "268 million"
+      ],
+      "article_id": "energy-rates-4"
+    },
+    {
+      "claim": "The utility will spend $310 million on storm hardening over four years.",
+      "markers": [
+        "310 million"
+      ],
+      "article_id": "energy-rates-3"
+    }
+  ],
+  "known_loaded_terms": {
+    "energy-rates-1": [],
+    "energy-rates-2": [
+      "SHOCK",
+      "hammered",
+      "brutal",
+      "money-grab"
+    ],
+    "energy-rates-3": [
+      "vital",
+      "prudent",
+      "future-proof"
+    ],
+    "energy-rates-4": [
+      "rubber-stamped",
+      "sweetheart deal"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Regulators approve 8.4 percent electricity rate increase for Tri-Valley customers",
+    "neutral_summary": "State regulators approved an 8.4 percent increase in residential electricity rates for Tri-Valley Power customers. The typical household bill will rise by about $14 a month from January.",
+    "framings": {
+      "energy-rates-1": {
+        "unique_angle": "States what was requested, what was approved and the effect on bills.",
+        "tone_label": "matter_of_fact"
+      },
+      "energy-rates-2": {
+        "unique_angle": "Leads with hardship and does not mention that regulators cut the utility's request.",
+        "tone_label": "alarmist"
+      },
+      "energy-rates-3": {
+        "unique_angle": "Calls the increase an adjustment and stresses grid spending rather than household cost.",
+        "tone_label": "promotional"
+      },
+      "energy-rates-4": {
+        "unique_angle": "Links the increase to the utility's profit and the rejected low-income exemption.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

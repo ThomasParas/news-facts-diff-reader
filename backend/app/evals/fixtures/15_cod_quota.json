@@ -1,0 +1,150 @@
+{
+  "id": "cod-quota",
+  "topic": "Fishing quota",
+  "articles": [
+    {
+      "id": "cod-quota-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/cod-quota/1",
+      "headline": "Fisheries council cuts cod catch limit by 30 percent",
+      "body": "The fisheries council on Friday cut the cod catch limit by 30 percent for the coming season, to 8,400 tonnes. The decision follows a survey that found cod stocks had fallen for a fourth year. The council will review the limit in the autumn. A $12 million fund will help affected crews.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "cod-quota-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/cod-quota/2",
+      "headline": "Fishing towns GUTTED: bureaucrats sink cod crews",
+      "body": "Pen-pushing bureaucrats have sunk the livelihoods of proud fishing families by hacking the cod catch limit by 30 percent. Boats will be allowed to land just 8,400 tonnes. Skipper Tom Arden said his harbor would be a ghost town by spring. Fish and chip lovers should brace for a battering at the till.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "cod-quota-3",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/cod-quota/3",
+      "headline": "Cod limit still above scientific advice after 30 percent cut",
+      "body": "The fisheries council cut the cod catch limit by 30 percent to 8,400 tonnes, but its own scientists had advised 6,000 tonnes. A survey found cod stocks had fallen for a fourth year. The council caved to industry pressure, conservation groups said. The limit will be reviewed in the autumn.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "The cod catch limit was cut by 30 percent.",
+      "key_terms": [
+        "30 percent"
+      ],
+      "evidence": [
+        {
+          "article_id": "cod-quota-1",
+          "quote": "cut the cod catch limit by 30 percent"
+        },
+        {
+          "article_id": "cod-quota-2",
+          "quote": "hacking the cod catch limit by 30 percent"
+        },
+        {
+          "article_id": "cod-quota-3",
+          "quote": "The fisheries council cut the cod catch limit by 30 percent"
+        }
+      ]
+    },
+    {
+      "claim": "The new limit is 8,400 tonnes.",
+      "key_terms": [
+        "8,400"
+      ],
+      "evidence": [
+        {
+          "article_id": "cod-quota-1",
+          "quote": "for the coming season, to 8,400 tonnes"
+        },
+        {
+          "article_id": "cod-quota-2",
+          "quote": "allowed to land just 8,400 tonnes"
+        },
+        {
+          "article_id": "cod-quota-3",
+          "quote": "by 30 percent to 8,400 tonnes"
+        }
+      ]
+    },
+    {
+      "claim": "A survey found cod stocks had fallen for a fourth year.",
+      "key_terms": [
+        "survey"
+      ],
+      "evidence": [
+        {
+          "article_id": "cod-quota-1",
+          "quote": "a survey that found cod stocks had fallen for a fourth year"
+        },
+        {
+          "article_id": "cod-quota-3",
+          "quote": "A survey found cod stocks had fallen for a fourth year"
+        }
+      ]
+    },
+    {
+      "claim": "The limit will be reviewed in the autumn.",
+      "key_terms": [
+        "autumn"
+      ],
+      "evidence": [
+        {
+          "article_id": "cod-quota-1",
+          "quote": "The council will review the limit in the autumn"
+        },
+        {
+          "article_id": "cod-quota-3",
+          "quote": "The limit will be reviewed in the autumn"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "The council's scientists had advised a limit of 6,000 tonnes.",
+      "markers": [
+        "6,000"
+      ],
+      "article_id": "cod-quota-3"
+    },
+    {
+      "claim": "A $12 million fund will help affected crews.",
+      "markers": [
+        "12 million"
+      ],
+      "article_id": "cod-quota-1"
+    }
+  ],
+  "known_loaded_terms": {
+    "cod-quota-1": [],
+    "cod-quota-2": [
+      "GUTTED",
+      "Pen-pushing bureaucrats",
+      "ghost town",
+      "battering"
+    ],
+    "cod-quota-3": [
+      "caved"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Cod catch limit cut by 30 percent for next season",
+    "neutral_summary": "The fisheries council cut next season's cod catch limit by 30 percent to 8,400 tonnes. A survey found that cod stocks have fallen, and the council will review the limit in the autumn.",
+    "framings": {
+      "cod-quota-1": {
+        "unique_angle": "Sets out the new limit, the survey behind it and support for crews.",
+        "tone_label": "matter_of_fact"
+      },
+      "cod-quota-2": {
+        "unique_angle": "Tells the story through fishing families and omits the stock survey and support fund.",
+        "tone_label": "alarmist"
+      },
+      "cod-quota-3": {
+        "unique_angle": "Compares the limit with the scientists' lower recommendation.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

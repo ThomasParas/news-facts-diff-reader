@@ -1,0 +1,171 @@
+{
+  "id": "port-strike",
+  "topic": "Port strike",
+  "articles": [
+    {
+      "id": "port-strike-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/port-strike/1",
+      "headline": "Kestrel Bay dockworkers end strike with tentative agreement",
+      "body": "Dockworkers at the port of Kestrel Bay returned to work on Sunday after union leaders and port operators reached a tentative agreement. The deal ends a strike that lasted six days. It raises wages by 18 percent over four years. Union members will vote on the contract next month. About 5,400 workers had walked off the job.",
+      "hours_before_latest": 4.5
+    },
+    {
+      "id": "port-strike-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/port-strike/2",
+      "headline": "Christmas SAVED? Greedy strike chaos finally ends at crippled port",
+      "body": "Shoppers can breathe again. The crippling dock strike that held the nation to ransom for six days is over. Bosses at Kestrel Bay caved to a tentative agreement handing workers an 18 percent pay bonanza over four years. Toy importer Glen Ferris said 40 of his containers were stuck at sea. The union must still vote on the deal.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "port-strike-3",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/port-strike/3",
+      "headline": "Port deal ends costly standoff, but automation fight looms",
+      "body": "Kestrel Bay terminals reopened on Sunday after operators agreed to an 18 percent wage increase over four years to end a costly six-day strike. Retailers put losses at $95 million a day. The tentative agreement postpones a decision on automated cranes, which operators call essential to staying competitive. Shipping executives warned that punishing labor costs would be passed on.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "port-strike-4",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/port-strike/4",
+      "headline": "Dockworkers win raise after six-day strike as operators' profits soar",
+      "body": "After a six-day strike, Kestrel Bay dockworkers have won an 18 percent raise over four years. The tentative agreement goes to a member vote next month. Port operators had stonewalled for months while their combined profits doubled since 2022, according to company filings. Injury rates at the terminals remain unaddressed, the union said.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "The parties reached a tentative agreement.",
+      "key_terms": [
+        "tentative agreement"
+      ],
+      "evidence": [
+        {
+          "article_id": "port-strike-1",
+          "quote": "union leaders and port operators reached a tentative agreement"
+        },
+        {
+          "article_id": "port-strike-3",
+          "quote": "The tentative agreement postpones a decision on automated cranes"
+        },
+        {
+          "article_id": "port-strike-4",
+          "quote": "The tentative agreement goes to a member vote next month"
+        }
+      ]
+    },
+    {
+      "claim": "The strike lasted six days.",
+      "key_terms": [
+        "six"
+      ],
+      "evidence": [
+        {
+          "article_id": "port-strike-1",
+          "quote": "The deal ends a strike that lasted six days"
+        },
+        {
+          "article_id": "port-strike-3",
+          "quote": "to end a costly six-day strike"
+        },
+        {
+          "article_id": "port-strike-4",
+          "quote": "After a six-day strike"
+        }
+      ]
+    },
+    {
+      "claim": "Wages will rise by 18 percent over four years.",
+      "key_terms": [
+        "18 percent"
+      ],
+      "evidence": [
+        {
+          "article_id": "port-strike-1",
+          "quote": "It raises wages by 18 percent over four years"
+        },
+        {
+          "article_id": "port-strike-3",
+          "quote": "an 18 percent wage increase over four years"
+        },
+        {
+          "article_id": "port-strike-4",
+          "quote": "an 18 percent raise over four years"
+        }
+      ]
+    },
+    {
+      "claim": "Union members still have to vote on the contract.",
+      "key_terms": [
+        "vote"
+      ],
+      "evidence": [
+        {
+          "article_id": "port-strike-1",
+          "quote": "Union members will vote on the contract next month"
+        },
+        {
+          "article_id": "port-strike-2",
+          "quote": "The union must still vote on the deal"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "Retailers put losses at $95 million a day.",
+      "markers": [
+        "95 million"
+      ],
+      "article_id": "port-strike-3"
+    },
+    {
+      "claim": "Operators' combined profits have doubled since 2022.",
+      "markers": [
+        "doubled since 2022"
+      ],
+      "article_id": "port-strike-4"
+    }
+  ],
+  "known_loaded_terms": {
+    "port-strike-1": [],
+    "port-strike-2": [
+      "Greedy",
+      "crippling",
+      "held the nation to ransom",
+      "caved"
+    ],
+    "port-strike-3": [
+      "costly standoff",
+      "punishing"
+    ],
+    "port-strike-4": [
+      "stonewalled",
+      "profits soar"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Kestrel Bay dockworkers and port operators reach tentative agreement",
+    "neutral_summary": "Dockworkers at Kestrel Bay ended a six-day strike after reaching a tentative agreement with port operators. The agreement raises wages by 18 percent over four years and still needs approval from union members.",
+    "framings": {
+      "port-strike-1": {
+        "unique_angle": "Describes the terms and the remaining step before the contract is final.",
+        "tone_label": "matter_of_fact"
+      },
+      "port-strike-2": {
+        "unique_angle": "Casts the strike as a threat to holiday shopping and the raise as a capitulation.",
+        "tone_label": "alarmist"
+      },
+      "port-strike-3": {
+        "unique_angle": "Emphasizes cost to retailers and the unresolved automation dispute from the operators' side.",
+        "tone_label": "opinionated"
+      },
+      "port-strike-4": {
+        "unique_angle": "Highlights operator profits and worker safety.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

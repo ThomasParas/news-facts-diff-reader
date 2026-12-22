@@ -1,0 +1,130 @@
+{
+  "id": "pharmacy-breach",
+  "topic": "Data breach",
+  "articles": [
+    {
+      "id": "pharmacy-breach-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/pharmacy-breach/1",
+      "headline": "Welford Pharmacy discloses breach affecting 2.3 million customers",
+      "body": "Welford Pharmacy said on Friday that an intruder gained access to records belonging to 2.3 million customers. The exposed data includes names and prescription histories. Payment card numbers were not involved, the company said. Welford is offering affected customers two years of free credit monitoring. The company notified law enforcement on May 6.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "pharmacy-breach-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/pharmacy-breach/2",
+      "headline": "Your secret pills EXPOSED: hackers raid pharmacy in nightmare breach",
+      "body": "Sinister hackers have ransacked the private records of 2.3 million Welford Pharmacy customers. Names and prescription histories are now in the hands of criminals in a nightmare privacy disaster. Cyber expert Milo Tran warned victims to change every password now. Welford's offer of two years of credit monitoring was mocked online as pathetic.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "pharmacy-breach-3",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/pharmacy-breach/3",
+      "headline": "Welford waited 47 days to tell customers about prescription data breach",
+      "body": "Welford Pharmacy waited 47 days before telling 2.3 million customers that their names and prescription histories had been exposed, according to a state filing. State law requires notice within 30 days. The company is offering two years of credit monitoring, a fig leaf that does nothing for leaked medical data, privacy advocates said.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "The breach affected 2.3 million Welford Pharmacy customers.",
+      "key_terms": [
+        "2.3 million"
+      ],
+      "evidence": [
+        {
+          "article_id": "pharmacy-breach-1",
+          "quote": "records belonging to 2.3 million customers"
+        },
+        {
+          "article_id": "pharmacy-breach-2",
+          "quote": "the private records of 2.3 million Welford Pharmacy customers"
+        },
+        {
+          "article_id": "pharmacy-breach-3",
+          "quote": "telling 2.3 million customers"
+        }
+      ]
+    },
+    {
+      "claim": "The exposed data included names and prescription histories.",
+      "key_terms": [
+        "prescription"
+      ],
+      "evidence": [
+        {
+          "article_id": "pharmacy-breach-1",
+          "quote": "The exposed data includes names and prescription histories"
+        },
+        {
+          "article_id": "pharmacy-breach-3",
+          "quote": "their names and prescription histories had been exposed"
+        }
+      ]
+    },
+    {
+      "claim": "Welford is offering two years of credit monitoring.",
+      "key_terms": [
+        "credit monitoring"
+      ],
+      "evidence": [
+        {
+          "article_id": "pharmacy-breach-1",
+          "quote": "offering affected customers two years of free credit monitoring"
+        },
+        {
+          "article_id": "pharmacy-breach-3",
+          "quote": "The company is offering two years of credit monitoring"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "Welford waited 47 days before notifying customers.",
+      "markers": [
+        "47 days"
+      ],
+      "article_id": "pharmacy-breach-3"
+    },
+    {
+      "claim": "Payment card numbers were not involved.",
+      "markers": [
+        "card numbers"
+      ],
+      "article_id": "pharmacy-breach-1"
+    }
+  ],
+  "known_loaded_terms": {
+    "pharmacy-breach-1": [],
+    "pharmacy-breach-2": [
+      "Sinister",
+      "ransacked",
+      "nightmare",
+      "pathetic"
+    ],
+    "pharmacy-breach-3": [
+      "fig leaf"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Welford Pharmacy says breach exposed records of 2.3 million customers",
+    "neutral_summary": "Welford Pharmacy said an intruder accessed records belonging to 2.3 million customers. The records included names and prescription histories, and the company is offering two years of credit monitoring.",
+    "framings": {
+      "pharmacy-breach-1": {
+        "unique_angle": "Specifies which data was and was not exposed.",
+        "tone_label": "matter_of_fact"
+      },
+      "pharmacy-breach-2": {
+        "unique_angle": "Stresses personal danger and does not say that card numbers were unaffected.",
+        "tone_label": "alarmist"
+      },
+      "pharmacy-breach-3": {
+        "unique_angle": "Focuses on the delay in notifying customers and the legal deadline.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

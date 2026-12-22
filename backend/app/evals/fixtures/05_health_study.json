@@ -1,0 +1,132 @@
+{
+  "id": "health-study",
+  "topic": "Health study",
+  "articles": [
+    {
+      "id": "health-study-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/health-study/1",
+      "headline": "Two cups of coffee a day linked to lower heart failure risk in study",
+      "body": "Adults who drank two cups of coffee a day had a 12 percent lower rate of heart failure than those who drank none, according to a study published on Friday. Researchers followed 41,200 adults for nine years. The authors cautioned that the study was observational and does not prove that coffee prevents heart disease. Participants reported their own coffee intake.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "health-study-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/health-study/2",
+      "headline": "Miracle in a mug! Coffee SLASHES deadly heart risk, doctors reveal",
+      "body": "Your morning cup could save your life. A bombshell study of 41,200 adults has revealed that drinking two cups of coffee a day slashes heart failure by 12 percent. The jaw-dropping findings have delighted caffeine addicts everywhere. Cardiologist Dr. Lena Orr said she now drinks a third cup. The miracle brew could be the simplest health hack of all.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "health-study-3",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/health-study/3",
+      "headline": "Coffee and heart health: what the new study does not show",
+      "body": "A widely shared study reports a 12 percent lower rate of heart failure among people who drink two cups of coffee a day. The research, which tracked 41,200 adults, was observational and does not prove cause and effect. The study received partial funding from a coffee trade association, according to its disclosure statement. Breathless headlines have glossed over that detail.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "Two cups of coffee a day was associated with a 12 percent lower rate of heart failure.",
+      "key_terms": [
+        "12 percent",
+        "heart failure"
+      ],
+      "evidence": [
+        {
+          "article_id": "health-study-1",
+          "quote": "Adults who drank two cups of coffee a day had a 12 percent lower rate of heart failure"
+        },
+        {
+          "article_id": "health-study-3",
+          "quote": "a 12 percent lower rate of heart failure among people who drink two cups of coffee a day"
+        }
+      ]
+    },
+    {
+      "claim": "The study included 41,200 adults.",
+      "key_terms": [
+        "41,200"
+      ],
+      "evidence": [
+        {
+          "article_id": "health-study-1",
+          "quote": "Researchers followed 41,200 adults"
+        },
+        {
+          "article_id": "health-study-2",
+          "quote": "study of 41,200 adults"
+        },
+        {
+          "article_id": "health-study-3",
+          "quote": "which tracked 41,200 adults"
+        }
+      ]
+    },
+    {
+      "claim": "The study was observational and does not prove cause and effect.",
+      "key_terms": [
+        "observational"
+      ],
+      "evidence": [
+        {
+          "article_id": "health-study-1",
+          "quote": "the study was observational and does not prove that coffee prevents heart disease"
+        },
+        {
+          "article_id": "health-study-3",
+          "quote": "was observational and does not prove cause and effect"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "The study received partial funding from a coffee trade association.",
+      "markers": [
+        "trade association"
+      ],
+      "article_id": "health-study-3"
+    },
+    {
+      "claim": "Researchers followed participants for nine years.",
+      "markers": [
+        "nine years"
+      ],
+      "article_id": "health-study-1"
+    }
+  ],
+  "known_loaded_terms": {
+    "health-study-1": [],
+    "health-study-2": [
+      "Miracle",
+      "bombshell",
+      "jaw-dropping",
+      "miracle brew"
+    ],
+    "health-study-3": [
+      "Breathless",
+      "glossed over"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Study links two daily cups of coffee to lower heart failure risk",
+    "neutral_summary": "A study of 41,200 adults found that people who drank two cups of coffee a day had a 12 percent lower rate of heart failure. The researchers said the study does not show that coffee is the cause.",
+    "framings": {
+      "health-study-1": {
+        "unique_angle": "Reports the association together with the study's design and limits.",
+        "tone_label": "matter_of_fact"
+      },
+      "health-study-2": {
+        "unique_angle": "Presents an association as a proven benefit and omits the authors' caution.",
+        "tone_label": "promotional"
+      },
+      "health-study-3": {
+        "unique_angle": "Examines the study's limits and discloses its funding.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

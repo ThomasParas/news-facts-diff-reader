@@ -1,0 +1,134 @@
+{
+  "id": "airline-merger",
+  "topic": "Airline merger",
+  "articles": [
+    {
+      "id": "airline-merger-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/airline-merger/1",
+      "headline": "Regulators approve Skylark merger with Pacific Crest, with conditions",
+      "body": "Federal regulators on Monday approved the $3.1 billion merger of Skylark Air and Pacific Crest Airlines. As a condition, the carriers must give up 26 daily slots at two airports. The combined airline would be the fifth largest in the country. The companies expect to close the deal by the end of the quarter.",
+      "hours_before_latest": 4.5
+    },
+    {
+      "id": "airline-merger-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/airline-merger/2",
+      "headline": "Brace for sky-high fares! Mega-airline monster gets green light",
+      "body": "Holidaymakers are set to be fleeced after watchdogs green-lit a $3.1 billion merger creating a mega-airline monster. Skylark Air and Pacific Crest must surrender 26 daily slots, but furious flyers say it is nowhere near enough. Travel blogger Tess Moyer predicted the death of the cheap weekend getaway.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "airline-merger-3",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/airline-merger/3",
+      "headline": "Skylark and Pacific Crest cleared for takeoff in $3.1 billion deal",
+      "body": "Skylark Air and Pacific Crest Airlines won approval on Monday for a transformative $3.1 billion merger. Executives forecast $240 million in annual savings. The airlines will divest 26 daily slots, a small price for a powerhouse network, analysts said. Loyalty programs will be combined next year. Shares of both carriers rallied.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "airline-merger-4",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/airline-merger/4",
+      "headline": "Airline merger approved over objections from antitrust staff",
+      "body": "Regulators approved the $3.1 billion merger of Skylark Air and Pacific Crest Airlines over the written objections of the agency's own antitrust staff, documents show. The companies agreed to give up 26 daily slots. On 14 routes, the merged airline will face no competitor. The toothless remedy will not protect passengers, consumer groups said.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "Regulators approved the $3.1 billion merger of Skylark Air and Pacific Crest Airlines.",
+      "key_terms": [
+        "3.1 billion"
+      ],
+      "evidence": [
+        {
+          "article_id": "airline-merger-1",
+          "quote": "approved the $3.1 billion merger of Skylark Air and Pacific Crest Airlines"
+        },
+        {
+          "article_id": "airline-merger-2",
+          "quote": "a $3.1 billion merger"
+        },
+        {
+          "article_id": "airline-merger-4",
+          "quote": "Regulators approved the $3.1 billion merger of Skylark Air and Pacific Crest Airlines"
+        }
+      ]
+    },
+    {
+      "claim": "The airlines must give up 26 daily slots.",
+      "key_terms": [
+        "26 daily slots"
+      ],
+      "evidence": [
+        {
+          "article_id": "airline-merger-1",
+          "quote": "the carriers must give up 26 daily slots at two airports"
+        },
+        {
+          "article_id": "airline-merger-3",
+          "quote": "The airlines will divest 26 daily slots"
+        },
+        {
+          "article_id": "airline-merger-4",
+          "quote": "The companies agreed to give up 26 daily slots"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "The merged airline will face no competitor on 14 routes.",
+      "markers": [
+        "14 routes"
+      ],
+      "article_id": "airline-merger-4"
+    },
+    {
+      "claim": "Executives forecast $240 million in annual savings.",
+      "markers": [
+        "240 million"
+      ],
+      "article_id": "airline-merger-3"
+    }
+  ],
+  "known_loaded_terms": {
+    "airline-merger-1": [],
+    "airline-merger-2": [
+      "fleeced",
+      "mega-airline monster",
+      "furious"
+    ],
+    "airline-merger-3": [
+      "transformative",
+      "powerhouse",
+      "small price"
+    ],
+    "airline-merger-4": [
+      "toothless"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Regulators clear Skylark and Pacific Crest airline merger with conditions",
+    "neutral_summary": "Federal regulators approved the $3.1 billion merger of Skylark Air and Pacific Crest Airlines. The airlines must give up 26 daily slots at two airports as a condition of approval.",
+    "framings": {
+      "airline-merger-1": {
+        "unique_angle": "Outlines the approval, its conditions and the resulting market position.",
+        "tone_label": "matter_of_fact"
+      },
+      "airline-merger-2": {
+        "unique_angle": "Predicts fare increases from reader and blogger reaction.",
+        "tone_label": "alarmist"
+      },
+      "airline-merger-3": {
+        "unique_angle": "Focuses on savings, shares and strategic benefits.",
+        "tone_label": "promotional"
+      },
+      "airline-merger-4": {
+        "unique_angle": "Reports internal dissent and routes left without competition.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

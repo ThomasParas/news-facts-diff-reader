@@ -1,0 +1,133 @@
+{
+  "id": "housing-vote",
+  "topic": "Local housing vote",
+  "articles": [
+    {
+      "id": "housing-vote-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/housing-vote/1",
+      "headline": "Millbrook board votes to allow fourplexes on residential lots",
+      "body": "The Millbrook planning board voted 7-4 on Monday to allow up to four homes on any residential lot in the town. The zoning change takes effect on July 1. It ends a rule dating to 1961 that limited most neighborhoods to detached single-family houses. Buildings will still be limited to three stories. The board received more than 600 written comments.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "housing-vote-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/housing-vote/2",
+      "headline": "Say goodbye to your backyard: board DESTROYS single-family zoning",
+      "body": "Quiet streets across Millbrook are under siege after a bitterly divided planning board voted 7-4 to let developers cram four homes onto a single residential lot. Stunned homeowners said they were blindsided. The zoning overhaul kicks in on July 1. Realtor Dana Whitlock warned that parking would become a bloodbath on narrow streets.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "housing-vote-3",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/housing-vote/3",
+      "headline": "Millbrook zoning reform opens the door to 1,900 new homes",
+      "body": "Builders cheered a landmark zoning reform in Millbrook that will allow up to four homes on residential lots from July 1. The planning board backed the measure 7-4. The regional builders' association projects 1,900 new homes over ten years, a long-overdue boost for a starved market. Permit fees will not change.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "Millbrook will allow up to four homes on a residential lot.",
+      "key_terms": [
+        "four",
+        "lot"
+      ],
+      "evidence": [
+        {
+          "article_id": "housing-vote-1",
+          "quote": "allow up to four homes on any residential lot in the town"
+        },
+        {
+          "article_id": "housing-vote-3",
+          "quote": "allow up to four homes on residential lots"
+        }
+      ]
+    },
+    {
+      "claim": "The planning board vote was 7-4.",
+      "key_terms": [
+        "7-4"
+      ],
+      "evidence": [
+        {
+          "article_id": "housing-vote-1",
+          "quote": "The Millbrook planning board voted 7-4 on Monday"
+        },
+        {
+          "article_id": "housing-vote-2",
+          "quote": "planning board voted 7-4"
+        },
+        {
+          "article_id": "housing-vote-3",
+          "quote": "The planning board backed the measure 7-4"
+        }
+      ]
+    },
+    {
+      "claim": "The zoning change takes effect on July 1.",
+      "key_terms": [
+        "july 1"
+      ],
+      "evidence": [
+        {
+          "article_id": "housing-vote-1",
+          "quote": "The zoning change takes effect on July 1"
+        },
+        {
+          "article_id": "housing-vote-2",
+          "quote": "The zoning overhaul kicks in on July 1"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "A builders' association projects 1,900 new homes over ten years.",
+      "markers": [
+        "1,900"
+      ],
+      "article_id": "housing-vote-3"
+    },
+    {
+      "claim": "Buildings will still be limited to three stories.",
+      "markers": [
+        "three stories"
+      ],
+      "article_id": "housing-vote-1"
+    }
+  ],
+  "known_loaded_terms": {
+    "housing-vote-1": [],
+    "housing-vote-2": [
+      "DESTROYS",
+      "under siege",
+      "cram",
+      "bloodbath"
+    ],
+    "housing-vote-3": [
+      "landmark",
+      "long-overdue",
+      "starved market"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Millbrook allows fourplexes on residential lots citywide",
+    "neutral_summary": "Millbrook's planning board voted 7-4 to allow buildings of up to four homes on residential lots. The new zoning rules take effect on July 1.",
+    "framings": {
+      "housing-vote-1": {
+        "unique_angle": "Explains what the zoning rule changes and what limits remain.",
+        "tone_label": "matter_of_fact"
+      },
+      "housing-vote-2": {
+        "unique_angle": "Frames the change as a threat to existing homeowners and omits the height limit.",
+        "tone_label": "alarmist"
+      },
+      "housing-vote-3": {
+        "unique_angle": "Highlights construction potential and quotes only builders.",
+        "tone_label": "promotional"
+      }
+    }
+  }
+}

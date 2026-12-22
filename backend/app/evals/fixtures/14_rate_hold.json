@@ -1,0 +1,135 @@
+{
+  "id": "rate-hold",
+  "topic": "Central bank decision",
+  "articles": [
+    {
+      "id": "rate-hold-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/rate-hold/1",
+      "headline": "Central bank keeps main interest rate at 4.25 percent",
+      "body": "The central bank kept its main interest rate at 4.25 percent on Wednesday, the third consecutive meeting without a change. Inflation was 2.9 percent in the latest reading, above the bank's 2 percent target. The governor said policymakers wanted more evidence that price growth was slowing. The next decision is due in six weeks.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "rate-hold-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/rate-hold/2",
+      "headline": "Mortgage MISERY drags on as heartless bankers refuse to budge",
+      "body": "Desperate homeowners were dealt another crushing blow as the central bank refused to budge from 4.25 percent. It is the third consecutive meeting without relief on the interest rate. First-time buyer Omar Reyes said his dream of owning a home was dead. With inflation at 2.9 percent, out-of-touch bankers say the pain must go on.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "rate-hold-3",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/rate-hold/3",
+      "headline": "Markets cheer steady hand as central bank holds at 4.25 percent",
+      "body": "Investors applauded the central bank's steady hand on Wednesday after it held its interest rate at 4.25 percent. The benchmark stock index rose 0.6 percent. Bank shares led gains. Inflation, at 2.9 percent, is on a glide path to target, strategists said. Most economists surveyed expect a first cut in June.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "The central bank kept its interest rate at 4.25 percent.",
+      "key_terms": [
+        "4.25 percent"
+      ],
+      "evidence": [
+        {
+          "article_id": "rate-hold-1",
+          "quote": "The central bank kept its main interest rate at 4.25 percent"
+        },
+        {
+          "article_id": "rate-hold-2",
+          "quote": "the central bank refused to budge from 4.25 percent"
+        },
+        {
+          "article_id": "rate-hold-3",
+          "quote": "it held its interest rate at 4.25 percent"
+        }
+      ]
+    },
+    {
+      "claim": "It was the third consecutive meeting without a change.",
+      "key_terms": [
+        "third consecutive"
+      ],
+      "evidence": [
+        {
+          "article_id": "rate-hold-1",
+          "quote": "the third consecutive meeting without a change"
+        },
+        {
+          "article_id": "rate-hold-2",
+          "quote": "It is the third consecutive meeting without relief"
+        }
+      ]
+    },
+    {
+      "claim": "Inflation was 2.9 percent in the latest reading.",
+      "key_terms": [
+        "2.9 percent"
+      ],
+      "evidence": [
+        {
+          "article_id": "rate-hold-1",
+          "quote": "Inflation was 2.9 percent in the latest reading"
+        },
+        {
+          "article_id": "rate-hold-2",
+          "quote": "With inflation at 2.9 percent"
+        },
+        {
+          "article_id": "rate-hold-3",
+          "quote": "Inflation, at 2.9 percent"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "The benchmark stock index rose 0.6 percent.",
+      "markers": [
+        "0.6 percent"
+      ],
+      "article_id": "rate-hold-3"
+    },
+    {
+      "claim": "The next decision is due in six weeks.",
+      "markers": [
+        "six weeks"
+      ],
+      "article_id": "rate-hold-1"
+    }
+  ],
+  "known_loaded_terms": {
+    "rate-hold-1": [],
+    "rate-hold-2": [
+      "MISERY",
+      "heartless",
+      "crushing blow",
+      "out-of-touch"
+    ],
+    "rate-hold-3": [
+      "steady hand",
+      "glide path"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Central bank holds interest rate at 4.25 percent",
+    "neutral_summary": "The central bank kept its main interest rate at 4.25 percent for a third consecutive meeting. Inflation was 2.9 percent in the latest reading, above the bank's 2 percent target.",
+    "framings": {
+      "rate-hold-1": {
+        "unique_angle": "Reports the decision, inflation data and the bank's reasoning.",
+        "tone_label": "matter_of_fact"
+      },
+      "rate-hold-2": {
+        "unique_angle": "Personalizes the decision through borrowers and assigns blame to the bank.",
+        "tone_label": "alarmist"
+      },
+      "rate-hold-3": {
+        "unique_angle": "Reads the decision through market gains and expected cuts.",
+        "tone_label": "promotional"
+      }
+    }
+  }
+}

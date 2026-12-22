@@ -1,0 +1,177 @@
+{
+  "id": "transit-funding",
+  "topic": "Transit funding",
+  "articles": [
+    {
+      "id": "transit-funding-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/transit-funding/1",
+      "headline": "City council approves $480 million bond for light-rail extension",
+      "body": "The city council voted 9-2 on Tuesday to approve a $480 million bond to extend the Eastline light-rail route. The extension will add 11 stations between Harrow Street and the airport. Construction is scheduled to begin in March, according to the transit authority. Council members heard about three hours of public comment before the vote. The authority said the bond will be repaid from existing sales tax revenue over 30 years.",
+      "hours_before_latest": 4.5
+    },
+    {
+      "id": "transit-funding-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/transit-funding/2",
+      "headline": "Taxpayers SOAKED! Council slams through half-billion train splurge!",
+      "body": "Furious residents packed City Hall as council members rammed through an eye-watering $480 million bond for the Eastline train. The 9-2 vote came after hours of angry testimony. Work crews are due to break ground in March, and drivers are bracing for a commuter nightmare on Harrow Street. One shop owner told The Daily Blare that construction could wipe out a third of her sales. The line will add 11 stations.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "transit-funding-3",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/transit-funding/3",
+      "headline": "Eastline bond clears council, unlocking game-changing growth corridor",
+      "body": "Developers welcomed a decisive 9-2 council vote on Tuesday that clears the way for the Eastline light-rail extension. The $480 million bond is a game-changing investment in the airport corridor, business groups said. Construction starts in March. The chamber of commerce estimates the project will support 3,200 construction jobs. Property owners near the 11 new stations expect a windfall as land values climb.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "transit-funding-4",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/transit-funding/4",
+      "headline": "Eastline bond passes despite unanswered questions on cost overruns",
+      "body": "The council approved a $480 million bond for the Eastline extension on a 9-2 vote, brushing aside warnings about the transit authority's record. An audit last year found the authority's previous rail project finished 22 percent over budget. Officials have yet to publish a contingency plan. The extension would add 11 stations, with construction set to begin in March. Watchdog groups called the timeline a rush job.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "The city council approved a $480 million bond for the Eastline extension.",
+      "key_terms": [
+        "480 million"
+      ],
+      "evidence": [
+        {
+          "article_id": "transit-funding-1",
+          "quote": "approve a $480 million bond to extend the Eastline light-rail route"
+        },
+        {
+          "article_id": "transit-funding-2",
+          "quote": "$480 million bond for the Eastline train"
+        },
+        {
+          "article_id": "transit-funding-4",
+          "quote": "The council approved a $480 million bond for the Eastline extension"
+        }
+      ]
+    },
+    {
+      "claim": "The council vote was 9-2.",
+      "key_terms": [
+        "9-2"
+      ],
+      "evidence": [
+        {
+          "article_id": "transit-funding-1",
+          "quote": "The city council voted 9-2 on Tuesday"
+        },
+        {
+          "article_id": "transit-funding-3",
+          "quote": "a decisive 9-2 council vote on Tuesday"
+        },
+        {
+          "article_id": "transit-funding-4",
+          "quote": "on a 9-2 vote"
+        }
+      ]
+    },
+    {
+      "claim": "The extension will add 11 stations.",
+      "key_terms": [
+        "11",
+        "stations"
+      ],
+      "evidence": [
+        {
+          "article_id": "transit-funding-1",
+          "quote": "The extension will add 11 stations"
+        },
+        {
+          "article_id": "transit-funding-2",
+          "quote": "The line will add 11 stations"
+        },
+        {
+          "article_id": "transit-funding-4",
+          "quote": "The extension would add 11 stations"
+        }
+      ]
+    },
+    {
+      "claim": "Construction is scheduled to begin in March.",
+      "key_terms": [
+        "march"
+      ],
+      "evidence": [
+        {
+          "article_id": "transit-funding-1",
+          "quote": "Construction is scheduled to begin in March"
+        },
+        {
+          "article_id": "transit-funding-3",
+          "quote": "Construction starts in March"
+        },
+        {
+          "article_id": "transit-funding-4",
+          "quote": "construction set to begin in March"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "The chamber of commerce estimates the project will support 3,200 construction jobs.",
+      "markers": [
+        "3,200"
+      ],
+      "article_id": "transit-funding-3"
+    },
+    {
+      "claim": "An audit found the authority's previous rail project finished 22 percent over budget.",
+      "markers": [
+        "22 percent"
+      ],
+      "article_id": "transit-funding-4"
+    }
+  ],
+  "known_loaded_terms": {
+    "transit-funding-1": [],
+    "transit-funding-2": [
+      "SOAKED",
+      "rammed through",
+      "eye-watering",
+      "commuter nightmare"
+    ],
+    "transit-funding-3": [
+      "game-changing",
+      "decisive",
+      "windfall"
+    ],
+    "transit-funding-4": [
+      "brushing aside",
+      "rush job"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Council approves $480 million bond for Eastline light rail",
+    "neutral_summary": "The city council voted 9-2 to approve a $480 million bond for the Eastline light-rail extension. Construction is scheduled to begin in March, and the line will add 11 stations.",
+    "framings": {
+      "transit-funding-1": {
+        "unique_angle": "Reports the vote, the scope and the repayment plan without assessing either side.",
+        "tone_label": "matter_of_fact"
+      },
+      "transit-funding-2": {
+        "unique_angle": "Centers on anger and disruption for drivers and shop owners, and omits how the bond is repaid.",
+        "tone_label": "alarmist"
+      },
+      "transit-funding-3": {
+        "unique_angle": "Presents the project as an economic win and leaves out the opposition at the hearing.",
+        "tone_label": "promotional"
+      },
+      "transit-funding-4": {
+        "unique_angle": "Emphasizes the authority's record on cost overruns and the missing contingency plan.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "ev-recall",
+  "topic": "Vehicle recall",
+  "articles": [
+    {
+      "id": "ev-recall-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/ev-recall/1",
+      "headline": "Halden Motors recalls 118,000 electric cars over battery seal",
+      "body": "Halden Motors is recalling 118,000 electric cars because a faulty battery seal can allow water to enter the pack. The company said on Tuesday it was aware of nine fires and no injuries. Dealers will replace the seal free of charge. The recall covers Model L sedans built between 2024 and 2025. Owners will be notified by mail.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "ev-recall-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/ev-recall/2",
+      "headline": "Ticking time bombs on your street: 118,000 electric cars could EXPLODE",
+      "body": "Halden owners are sleeping next to ticking time bombs. The car maker has been forced into a humiliating recall of 118,000 electric cars after a faulty battery seal was linked to nine fires. Neighbor Carla Voss watched one blaze and called it an inferno. Drivers are being told to park outside until dealers fix the death traps.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "ev-recall-3",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/ev-recall/3",
+      "headline": "Halden knew of battery seal defect for eight months before recall",
+      "body": "Halden Motors knew about a faulty battery seal for eight months before recalling 118,000 electric cars this week, internal emails show. Regulators have linked the defect to nine fires. No injuries have been reported. Repairs will be free of charge. The company's foot-dragging put drivers at risk, safety advocates said.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "Halden Motors is recalling 118,000 electric cars.",
+      "key_terms": [
+        "118,000"
+      ],
+      "evidence": [
+        {
+          "article_id": "ev-recall-1",
+          "quote": "Halden Motors is recalling 118,000 electric cars"
+        },
+        {
+          "article_id": "ev-recall-2",
+          "quote": "recall of 118,000 electric cars"
+        },
+        {
+          "article_id": "ev-recall-3",
+          "quote": "recalling 118,000 electric cars this week"
+        }
+      ]
+    },
+    {
+      "claim": "The recall concerns a faulty battery seal.",
+      "key_terms": [
+        "battery seal"
+      ],
+      "evidence": [
+        {
+          "article_id": "ev-recall-1",
+          "quote": "a faulty battery seal can allow water to enter the pack"
+        },
+        {
+          "article_id": "ev-recall-2",
+          "quote": "a faulty battery seal was linked to nine fires"
+        },
+        {
+          "article_id": "ev-recall-3",
+          "quote": "knew about a faulty battery seal"
+        }
+      ]
+    },
+    {
+      "claim": "Nine fires have been linked to the defect.",
+      "key_terms": [
+        "nine",
+        "fires"
+      ],
+      "evidence": [
+        {
+          "article_id": "ev-recall-1",
+          "quote": "it was aware of nine fires and no injuries"
+        },
+        {
+          "article_id": "ev-recall-3",
+          "quote": "Regulators have linked the defect to nine fires"
+        }
+      ]
+    },
+    {
+      "claim": "Repairs will be free of charge.",
+      "key_terms": [
+        "free"
+      ],
+      "evidence": [
+        {
+          "article_id": "ev-recall-1",
+          "quote": "Dealers will replace the seal free of charge"
+        },
+        {
+          "article_id": "ev-recall-3",
+          "quote": "Repairs will be free of charge"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "Halden knew about the defect for eight months before the recall.",
+      "markers": [
+        "eight months"
+      ],
+      "article_id": "ev-recall-3"
+    },
+    {
+      "claim": "The recall covers Model L sedans built between 2024 and 2025.",
+      "markers": [
+        "model l"
+      ],
+      "article_id": "ev-recall-1"
+    }
+  ],
+  "known_loaded_terms": {
+    "ev-recall-1": [],
+    "ev-recall-2": [
+      "ticking time bombs",
+      "humiliating",
+      "inferno",
+      "death traps"
+    ],
+    "ev-recall-3": [
+      "foot-dragging"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Halden Motors recalls 118,000 electric cars over battery seal defect",
+    "neutral_summary": "Halden Motors is recalling 118,000 electric cars because a battery seal can let in water. The company said it knows of nine fires and no injuries, and repairs will be free.",
+    "framings": {
+      "ev-recall-1": {
+        "unique_angle": "Identifies the affected cars, the defect and the repair.",
+        "tone_label": "matter_of_fact"
+      },
+      "ev-recall-2": {
+        "unique_angle": "Heightens the danger and omits that no injuries were reported.",
+        "tone_label": "alarmist"
+      },
+      "ev-recall-3": {
+        "unique_angle": "Reports how long the company knew of the defect.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

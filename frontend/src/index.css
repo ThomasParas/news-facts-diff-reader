@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@import "@fontsource-variable/literata/opsz.css";
+@import "@fontsource-variable/libre-franklin";
+
+/* Colors change with the theme, so utilities must point at the variables, not copy their values. */
+@theme inline {
+  --font-serif: "Literata Variable", Georgia, serif;
+  --font-sans: "Libre Franklin Variable", "Franklin Gothic Medium", sans-serif;
+  --color-paper: var(--paper);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-rule: var(--rule);
+  --color-pencil: var(--pencil);
+  --color-wash: var(--wash);
+  --color-doubt: var(--doubt);
+}
+
+:root {
+  color-scheme: light;
+  --paper: #e9e8e3;
+  --sheet: #f6f5f1;
+  --ink: #22252b;
+  --soft: #565b63;
+  --rule: #cbc9c1;
+  --pencil: #2b5c9e; /* the copy desk's blue pencil: marks, links and checked quotes */
+  --wash: #cfdef1;
+  --doubt: #7a5a12; /* anything unproven; never red */
+}
+
+[data-theme="slate"] {
+  color-scheme: dark;
+  --paper: #1b2025;
+  --sheet: #232a30;
+  --ink: #e3e2dc;
+  --soft: #a5abb1;
+  --rule: #3c454d;
+  --pencil: #8fb6ea;
+  --wash: #2b4566;
+  --doubt: #d6b265;
+}
+
+@layer base {
+  html {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button:not(:disabled), select:not(:disabled), summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--pencil);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  /* A loaded word, struck out the way a copy editor would. */
+  .struck {
+    text-decoration: line-through;
+    text-decoration-color: var(--pencil);
+    text-decoration-thickness: 2px;
+    text-decoration-skip-ink: none;
+  }
+  mark {
+    background: var(--wash);
+    color: inherit;
+    padding: 0.08em 0.15em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .btn {
+    @apply inline-flex min-h-9 items-center justify-center gap-2 rounded border border-rule bg-sheet px-3.5 py-1.5 text-sm font-medium text-ink transition-colors;
+  }
+  .btn:hover:not(:disabled) {
+    border-color: var(--soft);
+  }
+  .btn:disabled {
+    @apply cursor-not-allowed text-soft opacity-60;
+  }
+  .btn-primary {
+    @apply border-ink bg-ink text-sheet;
+  }
+  .btn-primary:disabled {
+    @apply border-rule bg-transparent;
+  }
+  .btn-primary:hover:not(:disabled) {
+    @apply border-pencil bg-pencil;
+  }
+  .link {
+    @apply text-pencil underline decoration-rule underline-offset-4 transition-colors hover:decoration-pencil;
+  }
+  .field {
+    @apply min-h-9 w-full rounded border border-rule bg-sheet px-3 py-1.5 text-sm text-ink;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "tech-outage",
+  "topic": "Tech outage",
+  "articles": [
+    {
+      "id": "tech-outage-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/tech-outage/1",
+      "headline": "Northgate Cloud restores service after outage of nearly four hours",
+      "body": "Northgate Cloud said service was restored on Wednesday after an outage that lasted 3 hours and 40 minutes. The company attributed the disruption to a faulty configuration change in its networking layer. Payment terminals, airline check-in systems and several news sites were affected. Northgate said no customer data was lost. It plans to publish a full incident report within ten days.",
+      "hours_before_latest": 4.5
+    },
+    {
+      "id": "tech-outage-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/tech-outage/2",
+      "headline": "Internet MELTDOWN: Millions stranded as cloud giant goes dark",
+      "body": "Chaos erupted across the country as tech titan Northgate Cloud went dark for 3 hours and 40 minutes. Shoppers were left helpless at tills and travelers were stranded at check-in desks. The company blamed a faulty configuration change for the catastrophic collapse. One airport manager described passengers in tears. Experts fear the next meltdown could be even worse.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "tech-outage-3",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/tech-outage/3",
+      "headline": "Northgate's swift response limits fallout from cloud disruption",
+      "body": "Northgate Cloud engineers moved swiftly on Wednesday to resolve a disruption traced to a faulty configuration change. Analysts praised the company's world-class transparency. Northgate confirmed that no customer data was lost. Shares closed down 1.8 percent, a modest dip that analysts called a buying opportunity. The company will offer service credits to affected customers.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "tech-outage-4",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/tech-outage/4",
+      "headline": "Third Northgate outage this year renews concern over cloud concentration",
+      "body": "An outage at Northgate Cloud lasting 3 hours and 40 minutes was the company's third major failure this year. A botched update, which the company described as a faulty configuration change, took down payment and airline systems. Northgate said no customer data was lost, a claim that has not been independently verified. Regulators have been asleep at the wheel on cloud concentration, campaigners said.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "The Northgate Cloud outage lasted 3 hours and 40 minutes.",
+      "key_terms": [
+        "3 hours",
+        "40 minutes"
+      ],
+      "evidence": [
+        {
+          "article_id": "tech-outage-1",
+          "quote": "an outage that lasted 3 hours and 40 minutes"
+        },
+        {
+          "article_id": "tech-outage-2",
+          "quote": "Northgate Cloud went dark for 3 hours and 40 minutes"
+        },
+        {
+          "article_id": "tech-outage-4",
+          "quote": "An outage at Northgate Cloud lasting 3 hours and 40 minutes"
+        }
+      ]
+    },
+    {
+      "claim": "Northgate attributed the outage to a faulty configuration change.",
+      "key_terms": [
+        "configuration change"
+      ],
+      "evidence": [
+        {
+          "article_id": "tech-outage-1",
+          "quote": "The company attributed the disruption to a faulty configuration change"
+        },
+        {
+          "article_id": "tech-outage-2",
+          "quote": "The company blamed a faulty configuration change"
+        },
+        {
+          "article_id": "tech-outage-3",
+          "quote": "a disruption traced to a faulty configuration change"
+        }
+      ]
+    },
+    {
+      "claim": "Northgate said no customer data was lost.",
+      "key_terms": [
+        "customer data"
+      ],
+      "evidence": [
+        {
+          "article_id": "tech-outage-1",
+          "quote": "Northgate said no customer data was lost"
+        },
+        {
+          "article_id": "tech-outage-3",
+          "quote": "Northgate confirmed that no customer data was lost"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "The outage was Northgate's third major failure this year.",
+      "markers": [
+        "third major failure"
+      ],
+      "article_id": "tech-outage-4"
+    },
+    {
+      "claim": "Northgate shares closed down 1.8 percent.",
+      "markers": [
+        "1.8 percent"
+      ],
+      "article_id": "tech-outage-3"
+    }
+  ],
+  "known_loaded_terms": {
+    "tech-outage-1": [],
+    "tech-outage-2": [
+      "MELTDOWN",
+      "Chaos erupted",
+      "catastrophic collapse",
+      "helpless"
+    ],
+    "tech-outage-3": [
+      "world-class",
+      "swiftly",
+      "buying opportunity"
+    ],
+    "tech-outage-4": [
+      "botched",
+      "asleep at the wheel"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Northgate Cloud outage lasts nearly four hours after configuration error",
+    "neutral_summary": "Northgate Cloud services were down for 3 hours and 40 minutes on Wednesday. The company said a faulty configuration change was the cause and that no customer data was lost.",
+    "framings": {
+      "tech-outage-1": {
+        "unique_angle": "Gives the duration, cause and affected services in sequence.",
+        "tone_label": "matter_of_fact"
+      },
+      "tech-outage-2": {
+        "unique_angle": "Dwells on stranded travelers and speculates about future outages.",
+        "tone_label": "alarmist"
+      },
+      "tech-outage-3": {
+        "unique_angle": "Focuses on the company's response and share price, and does not state how long the outage lasted.",
+        "tone_label": "promotional"
+      },
+      "tech-outage-4": {
+        "unique_angle": "Places the outage in a pattern of failures and questions the company's account.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

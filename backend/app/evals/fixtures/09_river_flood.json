@@ -1,0 +1,155 @@
+{
+  "id": "river-flood",
+  "topic": "Flooding",
+  "articles": [
+    {
+      "id": "river-flood-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/river-flood/1",
+      "headline": "Alder River crests at 24.6 feet, prompting evacuations in Corwin",
+      "body": "The Alder River crested at 24.6 feet on Saturday, flooding low-lying parts of Corwin. County officials ordered about 1,800 residents to evacuate. No deaths have been reported. Two shelters opened at local schools. Forecasters expect the water to recede by Monday evening.",
+      "hours_before_latest": 4.5
+    },
+    {
+      "id": "river-flood-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/river-flood/2",
+      "headline": "WALL OF WATER: Terror in Corwin as monster river swallows homes",
+      "body": "A monster wall of water tore through Corwin on Saturday as the raging Alder River hit 24.6 feet. Around 1,800 residents fled for their lives. Terrified pets were left clinging to rooftops. Miraculously, no deaths have been reported. Lifelong resident Hank Doyle said it looked like the end of the world.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "river-flood-3",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/river-flood/3",
+      "headline": "Corwin flood tests businesses as insurers ready rapid payouts",
+      "body": "Flooding from the Alder River closed 130 businesses in Corwin over the weekend, the merchants' association said. The river reached 24.6 feet on Saturday. Insurers said they stand ready with best-in-class rapid claims teams. The evacuation covered about 1,800 residents. Main Street is expected to bounce back stronger than ever.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "river-flood-4",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/river-flood/4",
+      "headline": "Corwin levee repairs were deferred twice before flood",
+      "body": "Before the Alder River reached 24.6 feet and forced about 1,800 residents from their homes, Corwin officials had twice deferred repairs to the town's levee, budget documents show. An engineering report in 2023 rated the structure poor. No deaths have been reported. Residents are paying the price for years of penny-pinching, one council member said.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "The Alder River reached 24.6 feet on Saturday.",
+      "key_terms": [
+        "24.6 feet"
+      ],
+      "evidence": [
+        {
+          "article_id": "river-flood-1",
+          "quote": "The Alder River crested at 24.6 feet on Saturday"
+        },
+        {
+          "article_id": "river-flood-2",
+          "quote": "the raging Alder River hit 24.6 feet"
+        },
+        {
+          "article_id": "river-flood-3",
+          "quote": "The river reached 24.6 feet on Saturday"
+        }
+      ]
+    },
+    {
+      "claim": "About 1,800 residents were told to evacuate.",
+      "key_terms": [
+        "1,800"
+      ],
+      "evidence": [
+        {
+          "article_id": "river-flood-1",
+          "quote": "County officials ordered about 1,800 residents to evacuate"
+        },
+        {
+          "article_id": "river-flood-3",
+          "quote": "The evacuation covered about 1,800 residents"
+        },
+        {
+          "article_id": "river-flood-4",
+          "quote": "forced about 1,800 residents from their homes"
+        }
+      ]
+    },
+    {
+      "claim": "No deaths have been reported.",
+      "key_terms": [
+        "deaths"
+      ],
+      "evidence": [
+        {
+          "article_id": "river-flood-1",
+          "quote": "No deaths have been reported"
+        },
+        {
+          "article_id": "river-flood-2",
+          "quote": "no deaths have been reported"
+        },
+        {
+          "article_id": "river-flood-4",
+          "quote": "No deaths have been reported"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "Repairs to the levee had been deferred twice.",
+      "markers": [
+        "deferred"
+      ],
+      "article_id": "river-flood-4"
+    },
+    {
+      "claim": "The flooding closed 130 businesses.",
+      "markers": [
+        "130"
+      ],
+      "article_id": "river-flood-3"
+    }
+  ],
+  "known_loaded_terms": {
+    "river-flood-1": [],
+    "river-flood-2": [
+      "WALL OF WATER",
+      "monster",
+      "fled for their lives",
+      "Terrified"
+    ],
+    "river-flood-3": [
+      "best-in-class",
+      "stronger than ever"
+    ],
+    "river-flood-4": [
+      "penny-pinching",
+      "paying the price"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Alder River flooding forces evacuation of 1,800 people",
+    "neutral_summary": "The Alder River crested at 24.6 feet on Saturday and flooded low-lying parts of Corwin. About 1,800 people were told to evacuate, and no deaths have been reported.",
+    "framings": {
+      "river-flood-1": {
+        "unique_angle": "Reports measurements, evacuation numbers and the forecast.",
+        "tone_label": "matter_of_fact"
+      },
+      "river-flood-2": {
+        "unique_angle": "Uses eyewitness drama and gives no forecast or shelter information.",
+        "tone_label": "alarmist"
+      },
+      "river-flood-3": {
+        "unique_angle": "Concentrates on business closures and insurers' readiness.",
+        "tone_label": "promotional"
+      },
+      "river-flood-4": {
+        "unique_angle": "Traces the flood to deferred levee maintenance.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

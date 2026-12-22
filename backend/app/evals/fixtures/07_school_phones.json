@@ -1,0 +1,151 @@
+{
+  "id": "school-phones",
+  "topic": "School phone policy",
+  "articles": [
+    {
+      "id": "school-phones-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/school-phones/1",
+      "headline": "Fairmont school board approves locked phone pouches for students",
+      "body": "The Fairmont school board voted 5-2 on Wednesday to require students to lock their phones in pouches during the school day. The policy applies to 23 middle and high schools and begins in September. Students with medical needs will be exempt. The pouches will cost the district about $410,000.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "school-phones-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/school-phones/2",
+      "headline": "Phone jail! Teens in uproar as board confiscates their lifeline",
+      "body": "Teenagers are in open revolt after killjoy board members voted 5-2 to lock phones in pouches during the school day. The draconian crackdown hits 23 middle and high schools from September. Mother of two Priya Nair said she was terrified she would not reach her sons in an emergency. A student petition has gathered 2,700 signatures.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "school-phones-3",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/school-phones/3",
+      "headline": "Fairmont's phone pouch contract went to a single bidder",
+      "body": "Fairmont's school board voted 5-2 to require locked phone pouches starting in September, awarding the contract without competitive bids. The policy covers 23 middle and high schools. Records show the supplier was the only company contacted. Evidence that such bans raise test scores is flimsy, researchers told Public Interest Monitor.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "The Fairmont school board voted 5-2 for the policy.",
+      "key_terms": [
+        "5-2"
+      ],
+      "evidence": [
+        {
+          "article_id": "school-phones-1",
+          "quote": "The Fairmont school board voted 5-2 on Wednesday"
+        },
+        {
+          "article_id": "school-phones-2",
+          "quote": "board members voted 5-2 to lock phones in pouches"
+        },
+        {
+          "article_id": "school-phones-3",
+          "quote": "Fairmont's school board voted 5-2"
+        }
+      ]
+    },
+    {
+      "claim": "Students must keep phones in locked pouches during the school day.",
+      "key_terms": [
+        "phones",
+        "pouches"
+      ],
+      "evidence": [
+        {
+          "article_id": "school-phones-1",
+          "quote": "require students to lock their phones in pouches during the school day"
+        },
+        {
+          "article_id": "school-phones-2",
+          "quote": "lock phones in pouches during the school day"
+        }
+      ]
+    },
+    {
+      "claim": "The policy covers 23 middle and high schools.",
+      "key_terms": [
+        "23"
+      ],
+      "evidence": [
+        {
+          "article_id": "school-phones-1",
+          "quote": "The policy applies to 23 middle and high schools"
+        },
+        {
+          "article_id": "school-phones-3",
+          "quote": "The policy covers 23 middle and high schools"
+        }
+      ]
+    },
+    {
+      "claim": "The policy begins in September.",
+      "key_terms": [
+        "september"
+      ],
+      "evidence": [
+        {
+          "article_id": "school-phones-1",
+          "quote": "begins in September"
+        },
+        {
+          "article_id": "school-phones-2",
+          "quote": "23 middle and high schools from September"
+        },
+        {
+          "article_id": "school-phones-3",
+          "quote": "starting in September"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "The contract was awarded without competitive bids.",
+      "markers": [
+        "competitive bids"
+      ],
+      "article_id": "school-phones-3"
+    },
+    {
+      "claim": "The pouches will cost the district about $410,000.",
+      "markers": [
+        "410,000"
+      ],
+      "article_id": "school-phones-1"
+    }
+  ],
+  "known_loaded_terms": {
+    "school-phones-1": [],
+    "school-phones-2": [
+      "Phone jail",
+      "open revolt",
+      "draconian crackdown",
+      "killjoy"
+    ],
+    "school-phones-3": [
+      "flimsy"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Fairmont schools to require phones be locked away during the school day",
+    "neutral_summary": "The Fairmont school board voted 5-2 to require students to keep phones in locked pouches during the school day. The policy covers 23 middle and high schools and begins in September.",
+    "framings": {
+      "school-phones-1": {
+        "unique_angle": "Lists who is covered, the exemption and the cost.",
+        "tone_label": "matter_of_fact"
+      },
+      "school-phones-2": {
+        "unique_angle": "Foregrounds opposition from teenagers and parents and omits the medical exemption.",
+        "tone_label": "alarmist"
+      },
+      "school-phones-3": {
+        "unique_angle": "Investigates how the contract was awarded and the evidence behind the policy.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

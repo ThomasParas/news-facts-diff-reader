@@ -1,0 +1,138 @@
+{
+  "id": "hiring-algorithms",
+  "topic": "AI hiring law",
+  "articles": [
+    {
+      "id": "hiring-algorithms-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/hiring-algorithms/1",
+      "headline": "Governor signs law requiring bias audits of hiring software",
+      "body": "The governor signed a law on Tuesday requiring annual bias audits of automated hiring tools. The law applies to employers with more than 100 employees. Companies that do not comply face fines of up to $5,000 per violation. Applicants must also be told when software is used to screen them. The law takes effect next year.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "hiring-algorithms-2",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/hiring-algorithms/2",
+      "headline": "Employers brace for burdensome new audit rules on hiring software",
+      "body": "Companies with more than 100 employees face a burdensome new mandate after the governor signed a law requiring annual bias audits of automated hiring tools. Fines run up to $5,000 per violation. A trade group estimates average compliance costs of $62,000 a year. Red tape of this kind will strangle innovation, the group's president said.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "hiring-algorithms-3",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/hiring-algorithms/3",
+      "headline": "New hiring algorithm law leaves enforcement to an understaffed office",
+      "body": "A law signed on Tuesday requires annual bias audits of automated hiring tools at employers with more than 100 employees. Enforcement falls to a labor office with six investigators. Fines of up to $5,000 per violation are a slap on the wrist for large companies, worker advocates said. Lobbyists gutted an earlier draft that let applicants sue.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "The law requires annual bias audits of automated hiring tools.",
+      "key_terms": [
+        "bias audits"
+      ],
+      "evidence": [
+        {
+          "article_id": "hiring-algorithms-1",
+          "quote": "requiring annual bias audits of automated hiring tools"
+        },
+        {
+          "article_id": "hiring-algorithms-2",
+          "quote": "a law requiring annual bias audits of automated hiring tools"
+        },
+        {
+          "article_id": "hiring-algorithms-3",
+          "quote": "requires annual bias audits of automated hiring tools"
+        }
+      ]
+    },
+    {
+      "claim": "The law applies to employers with more than 100 employees.",
+      "key_terms": [
+        "100 employees"
+      ],
+      "evidence": [
+        {
+          "article_id": "hiring-algorithms-1",
+          "quote": "The law applies to employers with more than 100 employees"
+        },
+        {
+          "article_id": "hiring-algorithms-2",
+          "quote": "Companies with more than 100 employees"
+        },
+        {
+          "article_id": "hiring-algorithms-3",
+          "quote": "employers with more than 100 employees"
+        }
+      ]
+    },
+    {
+      "claim": "Fines can reach $5,000 per violation.",
+      "key_terms": [
+        "5,000"
+      ],
+      "evidence": [
+        {
+          "article_id": "hiring-algorithms-1",
+          "quote": "fines of up to $5,000 per violation"
+        },
+        {
+          "article_id": "hiring-algorithms-2",
+          "quote": "Fines run up to $5,000 per violation"
+        },
+        {
+          "article_id": "hiring-algorithms-3",
+          "quote": "Fines of up to $5,000 per violation"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "A trade group estimates compliance costs of $62,000 a year.",
+      "markers": [
+        "62,000"
+      ],
+      "article_id": "hiring-algorithms-2"
+    },
+    {
+      "claim": "Enforcement falls to an office with six investigators.",
+      "markers": [
+        "six investigators"
+      ],
+      "article_id": "hiring-algorithms-3"
+    }
+  ],
+  "known_loaded_terms": {
+    "hiring-algorithms-1": [],
+    "hiring-algorithms-2": [
+      "burdensome",
+      "Red tape",
+      "strangle innovation"
+    ],
+    "hiring-algorithms-3": [
+      "slap on the wrist",
+      "gutted"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "State law will require annual bias audits of automated hiring tools",
+    "neutral_summary": "The governor signed a law requiring employers to have automated hiring tools audited for bias every year. The law applies to companies with more than 100 employees, and fines can reach $5,000 per violation.",
+    "framings": {
+      "hiring-algorithms-1": {
+        "unique_angle": "Summarizes the law's requirements, scope and penalties.",
+        "tone_label": "matter_of_fact"
+      },
+      "hiring-algorithms-2": {
+        "unique_angle": "Emphasizes compliance cost and quotes only the trade group.",
+        "tone_label": "opinionated"
+      },
+      "hiring-algorithms-3": {
+        "unique_angle": "Questions whether the law can be enforced and notes a provision that was removed.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}

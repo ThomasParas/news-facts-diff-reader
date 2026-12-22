@@ -1,0 +1,151 @@
+{
+  "id": "migraine-drug",
+  "topic": "Drug approval",
+  "articles": [
+    {
+      "id": "migraine-drug-1",
+      "outlet_name": "Meridian Wire",
+      "url": "https://example.com/migraine-drug/1",
+      "headline": "Regulator approves daily pill to prevent migraine",
+      "body": "The national drug regulator on Thursday approved veltrigant, a daily pill to prevent migraine in adults. In a trial of 1,940 patients, those taking the drug had about four fewer migraine days a month. The most common side effects were nausea and fatigue. The manufacturer, Orrin Therapeutics, said the drug will be available in April.",
+      "hours_before_latest": 4.5
+    },
+    {
+      "id": "migraine-drug-2",
+      "outlet_name": "The Daily Blare",
+      "url": "https://example.com/migraine-drug/2",
+      "headline": "Migraine CURE at last? Wonder pill wipes out agony for millions",
+      "body": "Millions of sufferers are celebrating a wonder pill that wipes out migraine agony. Veltrigant, approved on Thursday, gave patients about four fewer migraine days a month in a trial of 1,940 patients. Office worker Jo Hale called it a life-changing breakthrough after joining the trial. Doctors are bracing for a stampede of requests.",
+      "hours_before_latest": 3.0
+    },
+    {
+      "id": "migraine-drug-3",
+      "outlet_name": "Commerce Ledger",
+      "url": "https://example.com/migraine-drug/3",
+      "headline": "Orrin Therapeutics scores blockbuster approval for migraine pill",
+      "body": "Orrin Therapeutics scored a blockbuster approval on Thursday for veltrigant, its daily pill to prevent migraine. Analysts forecast peak annual sales of $1.7 billion. The trial of 1,940 patients delivered stellar results. The company has expanded a factory to meet demand.",
+      "hours_before_latest": 1.5
+    },
+    {
+      "id": "migraine-drug-4",
+      "outlet_name": "Public Interest Monitor",
+      "url": "https://example.com/migraine-drug/4",
+      "headline": "New migraine pill approved at $890 a month",
+      "body": "Veltrigant, a daily pill to prevent migraine, was approved on Thursday with a list price of $890 a month. In a trial of 1,940 patients, it reduced migraine by about four days a month. The trial did not compare it with older, cheaper drugs. Patient groups called the price obscene.",
+      "hours_before_latest": 0.0
+    }
+  ],
+  "expected_shared_facts": [
+    {
+      "claim": "Veltrigant, a daily pill to prevent migraine, was approved on Thursday.",
+      "key_terms": [
+        "approved"
+      ],
+      "evidence": [
+        {
+          "article_id": "migraine-drug-1",
+          "quote": "on Thursday approved veltrigant, a daily pill to prevent migraine in adults"
+        },
+        {
+          "article_id": "migraine-drug-2",
+          "quote": "Veltrigant, approved on Thursday"
+        },
+        {
+          "article_id": "migraine-drug-4",
+          "quote": "Veltrigant, a daily pill to prevent migraine, was approved on Thursday"
+        }
+      ]
+    },
+    {
+      "claim": "The trial included 1,940 patients.",
+      "key_terms": [
+        "1,940"
+      ],
+      "evidence": [
+        {
+          "article_id": "migraine-drug-1",
+          "quote": "In a trial of 1,940 patients"
+        },
+        {
+          "article_id": "migraine-drug-2",
+          "quote": "in a trial of 1,940 patients"
+        },
+        {
+          "article_id": "migraine-drug-3",
+          "quote": "The trial of 1,940 patients"
+        }
+      ]
+    },
+    {
+      "claim": "Patients taking the drug had about four fewer migraine days a month.",
+      "key_terms": [
+        "four",
+        "days"
+      ],
+      "evidence": [
+        {
+          "article_id": "migraine-drug-1",
+          "quote": "those taking the drug had about four fewer migraine days a month"
+        },
+        {
+          "article_id": "migraine-drug-2",
+          "quote": "gave patients about four fewer migraine days a month"
+        }
+      ]
+    }
+  ],
+  "single_source_only_claims": [
+    {
+      "claim": "The drug has a list price of $890 a month.",
+      "markers": [
+        "890"
+      ],
+      "article_id": "migraine-drug-4"
+    },
+    {
+      "claim": "Analysts forecast peak annual sales of $1.7 billion.",
+      "markers": [
+        "1.7 billion"
+      ],
+      "article_id": "migraine-drug-3"
+    }
+  ],
+  "known_loaded_terms": {
+    "migraine-drug-1": [],
+    "migraine-drug-2": [
+      "CURE",
+      "wonder pill",
+      "life-changing breakthrough",
+      "stampede"
+    ],
+    "migraine-drug-3": [
+      "blockbuster",
+      "stellar"
+    ],
+    "migraine-drug-4": [
+      "obscene"
+    ]
+  },
+  "reference": {
+    "neutral_headline": "Drug regulator approves oral migraine treatment veltrigant",
+    "neutral_summary": "The national drug regulator approved veltrigant, a daily pill to prevent migraine in adults. In a trial of 1,940 patients, those taking it had about four fewer migraine days a month.",
+    "framings": {
+      "migraine-drug-1": {
+        "unique_angle": "Covers the approval, trial result and side effects.",
+        "tone_label": "matter_of_fact"
+      },
+      "migraine-drug-2": {
+        "unique_angle": "Suggests a cure and leaves out side effects.",
+        "tone_label": "promotional"
+      },
+      "migraine-drug-3": {
+        "unique_angle": "Treats the approval as an investment story.",
+        "tone_label": "promotional"
+      },
+      "migraine-drug-4": {
+        "unique_angle": "Draws attention to price and the lack of comparison with existing drugs.",
+        "tone_label": "opinionated"
+      }
+    }
+  }
+}
