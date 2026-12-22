@@ -101,3 +101,7 @@ No test uses the network or a paid API.
 | `frontend/src/pages/` | Digest, story, feeds and eval bench |
 
 The app has no login and is meant for your own computer. Do not expose it to a network.
+
+## License
+
+[MIT](LICENSE)
